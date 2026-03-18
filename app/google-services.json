@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "68602283012",
+    "project_id": "sanriodex",
+    "storage_bucket": "sanriodex.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68602283012:android:3519b90f8d7939b057a151",
+        "android_client_info": {
+          "package_name": "com.example.sanriodex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "68602283012-32u2p6nnuvjpvvkm9i8h0ucbct1kla1d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sanriodex",
+            "certificate_hash": "218ec39f5dd6b4a66e0481761d4eb190ee0da189"
+          }
+        },
+        {
+          "client_id": "68602283012-a9i1cqdke9rk7vc4kbcf22tcbr9td7v2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuJgFioegUSUE2jFEDi7uvfzmSSG4piPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "68602283012-a9i1cqdke9rk7vc4kbcf22tcbr9td7v2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

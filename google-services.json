@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "68602283012",
+    "project_id": "sanriodex",
+    "storage_bucket": "sanriodex.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68602283012:android:3519b90f8d7939b057a151",
+        "android_client_info": {
+          "package_name": "com.example.sanriodex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuJgFioegUSUE2jFEDi7uvfzmSSG4piPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
